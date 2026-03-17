@@ -2,7 +2,7 @@ import React from 'react'
 
 import { BrowserRouter,Route,Routes  } from "react-router-dom";
 import UserLayout from './components/layout/UserLayout';
-import Home from './pages/home';
+import Home from './pages/Home';
 import {Toaster} from "sonner"
 import Login from './pages/Login';
 import RegisterPage from './pages/RegisterPage';
